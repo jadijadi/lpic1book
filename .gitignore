@@ -8,3 +8,4 @@ node_modules
 *.pyc
 __pycache__
 ._.DS_Store
+.venv/
